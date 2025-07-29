@@ -1,11 +1,11 @@
-import platform.ohos.hilog.OH_LOG_PrintMsg
-import platform.ohos.hilog.LOG_FATAL
-import platform.ohos.hilog.LOG_APP
+import platform.ohos.OH_LOG_Print
+import platform.ohos.LOG_APP
+import platform.ohos.LOG_FATAL
 
 actual fun getOsVersion(): String {
-    return "unknown"
+    return "harmony os version"
 }
 
 actual fun printLog(message: String) {
-    OH_LOG_PrintMsg(LOG_APP,LOG_FATAL, 0u, "KMP_WIZARD_LOG", message)
+    OH_LOG_Print(LOG_APP,LOG_FATAL, 0u, "KMP_WIZARD_LOG", message)
 }

@@ -3,7 +3,11 @@
 使用
 - 替换 `/Volumes/disk/git/kmp/kotlin22-ohos/build/repo` 为本地kotlin依赖目录
 - 替换 `/Volumes/disk/git/kmp/kotlin22-ohos/kotlin-native/dist/` 为本地kotlin-native工具地址
-- 打包二进制 `./gradlew clean build`
+- 打包二进制 
+```
+./gradlew ohosArm64Binaries
+./gradlew clean build
+```
 
 ```shell
 ./build/bin/macosArm64/releaseExecutable/KotlinNativeTemplate.kexe
