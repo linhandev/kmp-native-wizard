@@ -12,10 +12,14 @@ private val PrettyPrintJson = Json {
     prettyPrint = true
 }
 
-fun main() {
+@OptIn(kotlin.experimental.ExperimentalNativeApi::class)
+@CName("kotlin_main")
+fun main(): Int {
     val message = Message(
         topic = "Kotlin/Native",
         content = "Hello!"
     )
+    val a = 1 / 0
     println(PrettyPrintJson.encodeToString(message))
+    return 0
 }
